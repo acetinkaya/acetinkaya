@@ -27,8 +27,8 @@
 | Proje / Project | Destek / Funding | Rol ve Kapsam / Role & Scope |
 | :--- | :--- | :--- |
 | **Güvenli Sürüş Kaskı** *(Safe Driving Smart Helmet)* | TÜBİTAK 2209-A (2026) | Akademik danışman — sensör entegreli gerçek zamanlı sürücü güvenliği ve uyarı sistemi |
-| **Temelden Uygulamaya MATLAB Eğitimi** | TÜBİTAK 2237-A (2025–2026) | Yürütücü — uygulamalı MATLAB eğitim programının tasarımı ve yürütülmesi |
-| **META2IR: Güzergâh Hava Parametreleri Takibi** | TEKNOFEST — Sanayide Dijital Teknolojiler | Proje mentoru — YZ destekli otonom çevresel izleme platformu |
+| **[Temelden Uygulamaya MATLAB Eğitimi](https://matlabegitimi.gelisim.edu.tr/tr/konferans-icerik-projeTakvimi)** | TÜBİTAK 2237-A (2025–2026) | Teknik Eğitmen — Uygulamalı MATLAB eğitim programının tasarımı ve yürütülmesi |
+| **META2IR: Güzergâh Hava Parametrelerinin Takibi** | TEKNOFEST — Sanayide Dijital Teknolojiler | Proje mentoru — YZ destekli otonom çevresel izleme platformu |
 | **METABODY: YZ Destekli Akıllı Vücut Analizi** | TEKNOFEST — Sosyal İnovasyon | Proje mentoru — bilgisayarlı görü ve derin öğrenme tabanlı sağlık metrikleri platformu |
 | **[İGÜ Siber Akademi](https://siberakademi.gelisim.edu.tr/)** | İSTKA — Yetenek İstanbul Mali Destek Programı 2022<br>*(7.500.000 ₺ bütçe · 480 saat · Eyl. 2023 – Ağu. 2025)* | Teknik eğitmen — **Veri Yapıları ve Algoritmalar** (Ağu. 2024, Grup 1 & 2) ve **Yapay Zeka** (Eki. – Kas. 2024) derslerini yürüttüm; 110 katılımcı |
 | **Karbon Ayak İzi ve YZ ile Yük Tahmini** | İGÜ BAP (2024–2025) | Araştırmacı — bina enerji yükü tahmin modellemesi |
